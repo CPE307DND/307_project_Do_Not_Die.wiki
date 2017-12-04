@@ -1,0 +1,36 @@
+Our to do list includes, but is not limited to:
+
+-Choose Map
+   -Do Not Dies randomly generates a new map each game
+   -Player may specify a seed to generate a map, in order to possibly retry a map
+-Change Settings
+   -Player will be able to change the text size
+-Character
+   -Willpower, Agility, Speed, and Luck stats will have an effect
+   -Players will have an experience leveling system in place
+-Play
+   -Player will be able to open a pause menu
+      -Player will be able to view the map objective
+      -Player will be able to view the current map seed
+      -Player will be able to view the visited rooms and the ways they connect
+   -Player will be able to equip items from the inventory
+   -Battle:
+      -Enemies will actually take their turns and attack the player
+      -Player will have consumable items that can heal them
+   -There will be some end condition other than clearing the map of enemies
+      -Possibilities include:
+         -Find a special treasure
+         -Defeat a special enemy
+         -Find a certain NPC and escort out
+         -Find the exit
+   -Inspect Room:
+      -Player will be able to read a random humorous description of the room
+      -Room description completeness will be based on a roll
+   -Inspect Item
+      -Player will be able to read a random humorous description of the item
+      -Item description completeness will be based on a roll
+-UI
+   -We will have one
+   -Will be minimalist in design
+   -Will have green on black color scheme
+   -Must look like a terminal
